@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Invitation imagery is cropped from the user-supplied reference image (via lovable-assets), never AI-generated — user asked for an exact match.
