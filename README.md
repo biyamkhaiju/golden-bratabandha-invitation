@@ -1,14 +1,16 @@
-# Welcome to your Lovable project
+# Golden Bratabandha Invitation
+
+Recreate the reference image as an almost pixel-perfect, fully responsive, single-page scrolling Bratabandha invitation website. Match the exact deep maroon and antique gold theme, typography, layout, decorative borders, floral arrangements, Ganesha hero section, boy's portrait, event details, family section, banquet venue details, gallery and RSVP section. Add elegant, continuously falling flower petals throughout the website with smooth animations. Include subtle glowing effects and transitions. Maintain the same premium, luxurious aesthetic. Do not redesign, simplify, or replace the reference imagery with unrelated AI-generated visuals. The website should be exact exact to reference image.
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/8e48acb1-5d54-4faa-92f1-d89037385b20).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +22,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
